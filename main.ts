@@ -23,6 +23,7 @@ function checkFridgeText(text: string): void {
   }
 }
 
+// Only a checked text leaves the fridge; anything else stays inside.
 checkFridgeText(fridgeText);
 
 // Graders set MAKEFUN_OUTPUT_DIR; local runs can point it at ./out.
